@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PesquisaApp.Api/PesquisaApp.Api.csproj" Id="a00c5441-0a5a-409d-8a47-62f5303e77dc" />
+  <Project Path="PesquisaApp.Domain/PesquisaApp.Domain.csproj" />
+  <Project Path="PesquisaApp.Infrastructure/PesquisaApp.Infrastructure.csproj" />
+</Solution>
